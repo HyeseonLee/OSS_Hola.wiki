@@ -77,8 +77,15 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
 [Documentation]
 
 ## 2. Project Home Page
-  (# url)
-<img width="945" alt="KakaoTalk_20200625_073558198" src="https://user-images.githubusercontent.com/62607197/85634990-cf374e00-b6b7-11ea-806e-06b5c1513ccd.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636" src="https://user-images.githubusercontent.com/62432967/85744788-1ec15c80-b740-11ea-9ff4-3e375906f735.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636_01" src="https://user-images.githubusercontent.com/62432967/85744797-208b2000-b740-11ea-8d01-48c8b61a8c05.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636_02" src="https://user-images.githubusercontent.com/62432967/85744803-2254e380-b740-11ea-9490-9e3439d242d0.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636_03" src="https://user-images.githubusercontent.com/62432967/85744809-23861080-b740-11ea-8e40-1fd3f4fc48e3.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636_04" src="https://user-images.githubusercontent.com/62432967/85744816-241ea700-b740-11ea-8c63-8ff45eb428c7.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636_05" src="https://user-images.githubusercontent.com/62432967/85744826-25e86a80-b740-11ea-9816-1c9ae6a79bdc.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636_06" src="https://user-images.githubusercontent.com/62432967/85744827-25e86a80-b740-11ea-9991-ee634170f375.png">
+<img width="1792" alt="KakaoTalk_20200625_235724636_07" src="https://user-images.githubusercontent.com/62432967/85744829-26810100-b740-11ea-9e5e-99e72592e539.png">
+
 
 ## 3. Introduce our Project
 
