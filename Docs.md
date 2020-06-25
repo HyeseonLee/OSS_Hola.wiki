@@ -112,7 +112,7 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
     d. Login: Access the account.
     e. Tap :
       1. Home: Learning exercise with artificial intelligence, showing popular video clips and inducing video viewing.
-      2. Learning Exercise with Artificial Intelligence: Corrects the posture of the user on the camera.
+      2. AI training: Corrects the posture of the user on the camera.
       3. Popular videos: Other users are very good. Randomly print out one image to induce viewing.
 
 #### 3. Artificial Intelligence
