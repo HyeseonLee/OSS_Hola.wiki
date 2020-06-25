@@ -146,7 +146,15 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
 
 ####  4. Project Repository
 
-![프로젝트 repo](https://user-images.githubusercontent.com/62432967/85739292-a062bb80-b73b-11ea-99ff-4683700f4905.jpg)
+![레포입니다](https://user-images.githubusercontent.com/62432967/85753473-3f40e500-b747-11ea-851d-71e7235a649c.jpg)
+
+#### 5. project language
+    a. Python
+    b. HTML
+    c. CSS
+    d. JS
+    e. Jquery
+    f. Json
 
 
 ## 4. Collaboration
@@ -229,7 +237,6 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
 
     a. Pull request by leaving comments, such as questions about source code.
     b. Merge pull request to reflect the pull request once the comment is resolved.
-    c. When the source code is exhausted, the corresponding issue is closed automatically.
 
 
 ####  7. [slack](https://slack.com/intl/en-kr/)
@@ -287,9 +294,9 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
 <img width="946" alt="KakaoTalk_20200625_074230109" src="https://user-images.githubusercontent.com/62607197/85635026-e1b18780-b6b7-11ea-8ebc-4efefc2ed47d.png">
 
 
-### Project develop
-1) Application is required after training for lunges, push-ups, and plank models excluding squat models.
-2) Implementing search functions
-3) Survey on the movement of interest when signing up as a member
-4) Recommended videos are provided after collecting the movement of interest.
-5) Implementing My Page function
+## 6. Project develop list
+      1) Application is required after training for lunges, push-ups, and plank models excluding squat models.
+      2) Implementing search functions
+      3) Survey on the movement of interest when signing up as a member
+      4) Recommended videos are provided after collecting the movement of interest.
+      5) Implementing My Page function
