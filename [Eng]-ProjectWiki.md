@@ -77,14 +77,33 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
     [Documentation]
 
 ## 2. Project Home Page
+### main home
 ![image](https://user-images.githubusercontent.com/51046701/85747143-fd617000-b741-11ea-9fd1-432ef4b7cee9.png)
+### AI training home
 ![image](https://user-images.githubusercontent.com/51046701/85747488-4a454680-b742-11ea-94c7-7c6dbe17f24e.png)
+### popular video home (#하체)
 <img width="1792" alt="KakaoTalk_20200626_002807024" src="https://user-images.githubusercontent.com/62432967/85749732-0fdca900-b744-11ea-9c3f-62112abc62f2.png">
+
+### popular video home (#상체)
+
 <img width="1792" alt="KakaoTalk_20200626_002807024_01" src="https://user-images.githubusercontent.com/62432967/85749743-11a66c80-b744-11ea-97ff-8d4a38006ffd.png">
+
+### popular video detail
+
 ![image](https://user-images.githubusercontent.com/51046701/85747748-837db680-b742-11ea-9047-d8c919934de3.png)
+
+### AI training detail
+
 ![인공지능 디테일 최종](https://user-images.githubusercontent.com/62432967/85749041-77debf80-b743-11ea-80e1-2b55411bea24.jpg)
+
+### sign up
+
 ![image](https://user-images.githubusercontent.com/51046701/85747875-9e502b00-b742-11ea-8b02-fc035a8c0a1e.png)
+
+### sign in
+
 ![image](https://user-images.githubusercontent.com/51046701/85748175-d5264100-b742-11ea-8cee-1d7f595a6e9d.png)
+
 
 
 
@@ -101,7 +120,7 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
     c. method :
       1. The user sets up the camera to compare his or her posture with that of the video.
       2. Learn artificial intelligence so that the alarm goes off when the posture is off. 
-      3. Survey the exercise of interest in sign-up and recommend the exercise based on interest.
+
 
 ####  2. composition, function
 
@@ -266,3 +285,11 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
         - Application within the project: training on four movements (squat, lunge, plank, push-up) of artificial intelligence services
 <img width="952" alt="KakaoTalk_20200625_074130125" src="https://user-images.githubusercontent.com/62607197/85635019-deb69700-b6b7-11ea-9275-8d90c1c905b5.png">
 <img width="946" alt="KakaoTalk_20200625_074230109" src="https://user-images.githubusercontent.com/62607197/85635026-e1b18780-b6b7-11ea-8ebc-4efefc2ed47d.png">
+
+
+### Project develop
+1) Application is required after training for lunges, push-ups, and plank models excluding squat models.
+2) Implementing search functions
+3) Survey on the movement of interest when signing up as a member
+4) Recommended videos are provided after collecting the movement of interest.
+5) Implementing My Page function
