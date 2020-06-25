@@ -77,15 +77,13 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
     [Documentation]
 
 ## 2. Project Home Page
-<img width="1792" alt="KakaoTalk_20200625_235724636" src="https://user-images.githubusercontent.com/62432967/85744788-1ec15c80-b740-11ea-9ff4-3e375906f735.png">
-<img width="1792" alt="KakaoTalk_20200625_235724636_01" src="https://user-images.githubusercontent.com/62432967/85744797-208b2000-b740-11ea-8d01-48c8b61a8c05.png">
-<img width="1792" alt="KakaoTalk_20200625_235724636_02" src="https://user-images.githubusercontent.com/62432967/85744803-2254e380-b740-11ea-9490-9e3439d242d0.png">
-<img width="1792" alt="KakaoTalk_20200625_235724636_03" src="https://user-images.githubusercontent.com/62432967/85744809-23861080-b740-11ea-8e40-1fd3f4fc48e3.png">
-<img width="1792" alt="KakaoTalk_20200625_235724636_04" src="https://user-images.githubusercontent.com/62432967/85744816-241ea700-b740-11ea-8c63-8ff45eb428c7.png">
+![image](https://user-images.githubusercontent.com/51046701/85747143-fd617000-b741-11ea-9fd1-432ef4b7cee9.png)
+![image](https://user-images.githubusercontent.com/51046701/85747488-4a454680-b742-11ea-94c7-7c6dbe17f24e.png)
+![image](https://user-images.githubusercontent.com/51046701/85747584-5e894380-b742-11ea-88ed-20e8da1582a9.png)
+![image](https://user-images.githubusercontent.com/51046701/85747748-837db680-b742-11ea-9047-d8c919934de3.png)
 ![인공지능 디테일 최종](https://user-images.githubusercontent.com/62432967/85749041-77debf80-b743-11ea-80e1-2b55411bea24.jpg)
-
-<img width="1792" alt="KakaoTalk_20200625_235724636_05" src="https://user-images.githubusercontent.com/62432967/85744826-25e86a80-b740-11ea-9816-1c9ae6a79bdc.png">
-<img width="1792" alt="KakaoTalk_20200625_235724636_06" src="https://user-images.githubusercontent.com/62432967/85744827-25e86a80-b740-11ea-9991-ee634170f375.png">
+![image](https://user-images.githubusercontent.com/51046701/85747875-9e502b00-b742-11ea-8b02-fc035a8c0a1e.png)
+![image](https://user-images.githubusercontent.com/51046701/85748175-d5264100-b742-11ea-8cee-1d7f595a6e9d.png)
 
 
 
