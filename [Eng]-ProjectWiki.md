@@ -92,6 +92,9 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
 
 ![image](https://user-images.githubusercontent.com/51046701/85747748-837db680-b742-11ea-9047-d8c919934de3.png)
 
+### popular video detail_Implementing comment function
+![image](https://user-images.githubusercontent.com/51046701/85756810-18d07900-b74a-11ea-8a65-20784b8fd7c4.png)
+
 ### AI training detail
 
 ![인공지능 디테일 최종](https://user-images.githubusercontent.com/62432967/85749041-77debf80-b743-11ea-80e1-2b55411bea24.jpg)
@@ -117,6 +120,9 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
     b. purpose :
       1.  Introduce artificial intelligence with images to correct the user's posture.
       2. Promote sustainability by inducing interest in exercise.
+      3. You can do the exercise you want by looking at the exercise by tag.
+      4. Entering YouTube and home-treating can tempt you to watch other videos, and build a page specializing in exercise to increase your focus on exercise.
+      5. Encourage motivation by reading comments from people who work out.
     c. method :
       1. The user sets up the camera to compare his or her posture with that of the video.
       2. Learn artificial intelligence so that the alarm goes off when the posture is off. 
