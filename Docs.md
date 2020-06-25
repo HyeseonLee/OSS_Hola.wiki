@@ -1,5 +1,6 @@
 ## 1. Team Members
 Lee Hye-sun (Software Department 2019077183) - Project Manager
+
 [Back-end]
 - Using A-jax to implement image-by-user, user-by-good functions (OK, OK, Cancel)
 - Implementing the function of sorting and printing images according to category (#tags)
@@ -11,7 +12,10 @@ Lee Hye-sun (Software Department 2019077183) - Project Manager
 
 [Front-end]
 - Check and correct the overall layout frame before applying css.
+
+
 Noh Ji-young (Industrial Management Engineering Department 2018042660)
+
 [Back-end]
 - Implementing login/member sign-up function
 - By image, user, and comment function (registration, listing)
@@ -23,7 +27,10 @@ Noh Ji-young (Industrial Management Engineering Department 2018042660)
 
 [Front-end]
 - Check and correct the overall final layover.
+
+
 Yoon Jin-nan (Software Department 2019044802)
+
 [Back-end]
 - AI motion training
 - Insert video by category
@@ -36,7 +43,10 @@ Yoon Jin-nan (Software Department 2019044802)
 - AI detail page frame configuration
 - Modifying the layout of popular video details pages
 - Complement overall layout
+
+
 Ko Yu-mi (Industrial Management Engineering Department 2018042533)
+
 [Back-end]
 - AI motion training
 - Insert video by category
@@ -50,7 +60,10 @@ Ko Yu-mi (Industrial Management Engineering Department 2018042533)
 - Working out with artificial intelligence home page frame composition
 
 [Documentation]
+
+
 Yoo Ji-gun (Industrial Management Engineering, 2017061044)
+
 [Back-end]
 - AI motion training
 
