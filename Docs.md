@@ -48,7 +48,7 @@
 
 ####  4. Project Repository
 
-    a. (# 프로젝트 마무리 후 폴더의 구조를 그리고, 간단한 설명)
+![프로젝트 repo](https://user-images.githubusercontent.com/62432967/85739292-a062bb80-b73b-11ea-99ff-4683700f4905.jpg)
 
 
 ## 4. Collaboration
