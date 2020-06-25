@@ -56,15 +56,15 @@
 ####  1. [github](https://github.com/) Development Process
 ![프로젝트](https://user-images.githubusercontent.com/62432967/85709208-00e3ff80-b720-11ea-9295-7428570ec0a7.JPG)
 
-    a.  제안할 작업이 생기면, Project To do에 카드 생성
-    b. issue로 생성하고 싶은 부분은 convert to issue
-    c. 해당 작업을 진행할 담당자가 정해지면 assign
-    d. 생성된 issue는 Project에 Doing으로 이동
-    e. 개발자는 issue/<이슈 번호> 네이밍을 가진 branch를 master에서 checkout. (ex. issue번호가 9번이라면, issue/9 )
-    f. 작업이 완료되면 master branch로 pull request를 올린 이후 reviewer 기능을 통해 동료 개발자에게 리뷰를 요청하고, Project를 선택. (pull request가 Review Requested에 위치 할 것.)
-    g. review가 approve되면 merge하고, 문제 없이 작업이 완료되면 issue를 close하고 작업 branch를 제거. (pull request는 Reviewed로, issue는 Done으로 이동할 것.)
+    a. Generate a card in Project To do when a suggestion is made.
+    b. The part that you want to create as an issue is convert to issue.
+    c. Assign once the person in charge of the work is determined.
+    d. The generated issue is moved to 'Doing' on the project
+    e. Developers check out the branch with the name issue/<issue number> from the master. (If the number is 9, issue/9)
+    f. When the task is completed, post a pull request to the master branch and request a review from a fellow developer through the reviewer function and select a project. (Pull request will be located in Review Requested)
+    g. When the review is applied, perform a Merge. When the work is completed without any problems, close the issue and remove the work branch. (Pull request moved to Reviewed and issue to 'Done'.)
 
-####  2. 이슈 태그
+####  2. Tagging Issue
 
     a. enhancement : new feature or request
     b. frontend : ui/ux
@@ -73,52 +73,52 @@
 
 ####  3. Git commit message rule
 
-    a. [Front-end] [Back-end] [Etc] 와 같은 접두어 붙이기
-    b. docs: 문서를 수정하는 경우(회의록, TIL, READme.md 등)
-    c. feat: 새로운 기능을 추가할 경우
-    d. fix: 버그를 고친 경우
-    e. style: 코드 포맷 변경, 세미콜론 누락, 스타일적인 부분에서의 수정
-      ex ) [Front-end] feat: Add mainpage search box css
-       중앙정렬을 위해 검색 div의 사이즈를 줄였습니다.
+    a. Prefix to commit message (ex.[Front-end] [Back-end] [Etc])
+    b. docs: Modifying documents (meeting minutes, TIL, READme.md, etc.)
+    c. feat: When adding new features
+    d. fix: fix the bug
+    e.  change code format, miss semicolon, modify in style
+      ex ) [Front-end] Feat: Add mainpage search box css
+      Size of search div has been reduced for central alignment.
 
-####  4. Issue를 통한 작업 할당 및 Issue 기반 Brannch 생성
+####  4. Job assignments through Issue and creation of an Issue-based Branch
 
-    a. Issue를 통해 프로젝트에서 발생하는 모든 문제 관리
-    b. 각 이슈에 tag/label 부여 (생성된 이슈에 대해 labeling을 통해 주제 구분)
-    c. 해당 Issue에 대해 Assignees(책임자) 부여
+    a. Managing all issues in a project through Issue
+    b. Give tag/label to each issue (labeling the created issue)
+    c. Assignees for corresponding Issue
 
-####  5. 기능별 이슈 구분
+####  5. Identifying issues by function
 -----------------------
 
 - issue/1 : suggest git commit message rule
-- issue/2 : plan/page layout #enhancement
-- issue/3 : plan/feature design #enhancement
+- issue/2 : plan/page layout _#enhancement_
+- issue/3 : plan/feature design _#enhancement_
 - issue/4 : feature/video model
 - issue/5 : 개발 프로세스 정립
 - issue/6 : 서비스에 관한 의견 공유
-- issue/13 : feature/like user #feature
-- issue/14 : feature/signup login #feature
-- issue/16 : base page layout #frontend
-- issue/17 : main home page #frontend
-- issue/18 : login page #frontend
-- issue/19 : sign up page #frontend
-- issue/20 : main-AI-base-workout page #frontend
-- issue/21 : AI-base-workout detail page #frontend
-- issue/22 : main pop-video page #frontend
-- issue/23 : pop-video detail page #frontend
-- issue/25 : fitme data 수집 #enhancement
-- issue/33 : bug/signup 오작동 #bug
-- issue/34 : bug/login 오작동 #bug
-- issue/41 : feature/customized user model #feature
-- issue/42 : bug/좋아요 버튼 누르면 계속 로그인 창으로만 연결됨 #bug
-- issue/47 : connecting front-end & back-end #enhancement
-- issue/48 : feature/video tagging #feature
-- issue/53 : feature/comment model #feature
-- issue/58 : signup page/function #frontend
+- issue/13 : feature/like user _#feature_
+- issue/14 : feature/signup login _#feature_
+- issue/16 : base page layout _#frontend_
+- issue/17 : main home page _#frontend_
+- issue/18 : login page _#frontend_
+- issue/19 : sign up page _#frontend_
+- issue/20 : main-AI-base-workout page _#frontend_
+- issue/21 : AI-base-workout detail page _#frontend_
+- issue/22 : main pop-video page _#frontend_
+- issue/23 : pop-video detail page _#frontend_
+- issue/25 : fitme data 수집 _#enhancement_
+- issue/33 : bug/signup 오작동 _#bug_
+- issue/34 : bug/login 오작동 _#bug_
+- issue/41 : feature/customized user model _#feature_
+- issue/42 : bug/좋아요 버튼 누르면 계속 로그인 창으로만 연결됨 _#bug_
+- issue/47 : connecting front-end & back-end _#enhancement_
+- issue/48 : feature/video tagging _#feature_
+- issue/53 : feature/comment model _#feature_
+- issue/58 : signup page/function _#frontend_
 - issue/59 : mypage layout
-- issue/67 : design/main AI home #frontend
-- issue/72 : data upload #enhancement
-- issue/77 : feature/create comment #feature
+- issue/67 : design/main AI home _#frontend_
+- issue/72 : data upload _#enhancement_
+- issue/77 : feature/create _comment #feature_
 - issue/81 : model-training
 
 ----------------
@@ -129,60 +129,61 @@
 ![풀리퀘2](https://user-images.githubusercontent.com/62432967/85680780-945c0700-b705-11ea-8a15-dce9db9dd092.JPG)
 ![풀리퀘3](https://user-images.githubusercontent.com/62432967/85680787-958d3400-b705-11ea-9e5c-72337b111f15.JPG)
 
-    a. 소스코드에 대한 질문 등 comment를 남기는 방식으로 pull request 진행 
-    b. comment가 해결되면 Merge pull request로 해당 pull request 반영 
-    c. 소스코드가 merge되면 자동으로 해당 issue는 close 처리
+    a. Pull request by leaving comments, such as questions about source code.
+    b. Merge pull request to reflect the pull request once the comment is resolved.
+    c. When the source code is exhausted, the corresponding issue is closed automatically.
 
 
 ####  7. [slack](https://slack.com/intl/en-kr/)
 
-    a. github과 slack 연동
-    b. github repo에서 commit, push 등 이벤트 발생시 slack으로 notification 알림
-    c. 프로젝트 진행상황 보고 및 팀원 내 소통
+    a. github and slack interlock.
+    b. Notify by slack when events such as commit, push, etc. occur in github repo.
+    c. Reporting the progress of the project and communicating within the team.
 
-## 5. 개발 설계 관련 문서
+## 5. Development Design Related Program
+
 
 ####  1. Django
 
-    a. Django란?
+    a. What is Django?
 
-      1) 웹 프로그램을 쉽고 빠르게 만들수 있도록 도움을 주는 웹 프레임워크
-      2) 왜 프레임워크가 필요한가?
-        : 웹사이트를 구축할 때, 비슷한 유형의 요소들이 항상 필요(ex. 회원가입, 로그인, 로그아웃같이 사용자 인증을 다루는 방법 or 관리자패널, 폼 파일 업로드 등)
-        : 바로 사용할 수 있는 구성요소들을 갖춘 프레임 워크를 제작
+      1) Web framework that helps you create web programs quickly and easily
+      2) Why is a framework necessary?
+        : Similar types of elements are always required when building a website (ex. How to handle user authentication, such as membership, login, and logout, or administrator panel, upload form files, etc.)
+        : Create framework with ready-to-use components
 
-    b. django 구동 방식
+    b. How does Djnago work?
 
-      1) URLs: 분리된 뷰 함수를 작성하는 것이 각각의 리소스를 유지보수하기 훨씬 쉽다. URL mapper는 요청 URL을 기준으로 HTTP 요청을 적절한 view로 보내주기 위해 사용된다.
+      1) URLs: Creating a separate view function is much easier to maintain each resource. The URL mapper is used to send HTTP requests to the appropriate view based on the request URL.
 
-      2) View: HTTP 요청을 수신하고 HTTP 응답을 반환하는 요청 처리 함수이다. View는 Model을 통해 요청을 충족시키는 데 필요한 데이터에 접근하며 탬플릿에게 응답의 서식 설정을 맡긴다.
+      2) View: A request processing function that receives HTTP requests and returns HTTP responses. View uses the Model to access the data needed to meet the request and entrusts the template with formatting the response.
 
-      3) Models: application의 데이터 구조를 정의하고 데이터베이스의 기록을 관리(추가, 수정, 삭제)하고 query하는 방법을 제공하는 파이썬 객체이다.
+      3) Models: A Python object that defines the data structure of an application and provides a way to manage (add, modify, delete) and query the records of a database.
 
-      4) Templates: 파일의 구조나 레이아웃을 정의하고(예: HTML 페이지), 실제 내용을 보여주는 데 사용되는 플레이스홀더를 가진 텍스트 파일이다. view는 HTML 탬플릿을 이용하여 동적으로 HTML 페이지(.js, .html)를 만들고 model에서 가져온 데이터로 채운다. 탬플릿이 꼭 HTML 타입일 필요는 없다.
+      4) Templates: A text file that defines the structure or layout of a file (e.g., HTML pages), and has a placeholder used to show actual content. The view dynamically creates HTML pages (.js, .html) using HTML templates and populates them with data from models. The template does not necessarily have to be HTML type.
 
-    c. 가상환경(Virtual environment, virtualenv)
+    c. Virtual environment (virtualenv)
 
-      1) 프로젝트 기초 전부를 Python/Django와 분리 (웹사이트가 변경되도 개발 중인 것에 영향을 주지 않는다.)
-      2) 가상환경 사용하기 : (myvenv라는 이름의 가상환경을 만들었다면) 콘솔의 프롬프트 앞 (myvenv) 접두어가 붙으면 virtualenv 시작
+      1) Detach the entire foundation of the project from Python/Django (The website changes do not affect what is being developed.)
+      2) Using Virtual Environments: (If you have created a virtual environment named myvenv) Start virtualenv when the (myvenv) prefix is attached to the prompt on the console.
 
-    d. 프로젝트 내 적용 : 가상환경을 키고 Django 실행 후 서버 구동하기
+    d. Application in project: Turn on virtual environment and run server after running Django
 <img width="779" alt="KakaoTalk_20200625_073821296" src="https://user-images.githubusercontent.com/62607197/85635015-dc543d00-b6b7-11ea-8a9a-bdf5eee20932.png">
 
 
 ####  2. Teachable Machine
 
-    a. 웹캠을 통해 컴퓨터로 이미지/영상 인식 후 머신러닝 모델을 훈련하는 머신러닝 서비스
+    a. Machine learning service to train machine learning models after image/video recognition by computer through webcam
 
-    b.작동 방식
+    b. How does Teachable Machine work?
 
-      1) 예제 수집
+      1) Collecting examples
 
-      2) 모델 훈련 : 제공 한 예제를 기반으로 모델을 학습
+      2) Model training: Learning a model based on the example provided
 
-      3) 테스트 및 조정
+      3) Testing and adjusting
 
-      4) 모델 사용 
-        - 프로젝트 내 적용 : 인공지능 서비스 4가지 동작(squat, lunge, flank, push-up) 모델 훈련
+      4) Using the model
+        - Application within the project: training on four movements (squat, lunge, plank, push-up) of artificial intelligence services
 <img width="952" alt="KakaoTalk_20200625_074130125" src="https://user-images.githubusercontent.com/62607197/85635019-deb69700-b6b7-11ea-9275-8d90c1c905b5.png">
 <img width="946" alt="KakaoTalk_20200625_074230109" src="https://user-images.githubusercontent.com/62607197/85635026-e1b18780-b6b7-11ea-8ebc-4efefc2ed47d.png">
