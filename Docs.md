@@ -11,7 +11,7 @@ Lee Hye-sun (Software Department 2019077183) - Project Manager
      - Create functional models using relational data base, sqlite3 (Video, Like, Category)
 
     [Front-end]
-     - Check and correct the overall layout frame before applying css.
+     - Check and correct the overall layout frame before applying css
 
 
 Noh Ji-young (Industrial Management Engineering Department 2018042660)
@@ -26,7 +26,7 @@ Noh Ji-young (Industrial Management Engineering Department 2018042660)
      - Create functional models using sqlite3, a relational database (Comment, User, WorkingOutCategory )
 
     [Front-end]
-     - Check and correct the overall final layover.
+     - Check and correct the overall final layover
 
 
 Yoon Jin-nan (Software Department 2019044802)
@@ -120,8 +120,8 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
 [teachable machine](https://teachablemachine.withgoogle.com/)
 
     a. Learning exercise positions such as lunges, squats, push-ups, etc.
-    b. Entering data in FITME page
-    c. Count the user's exercise through the camera
+    b. Entering data in FITME page.
+    c. Count the user's exercise through the camera.
     d. If the user's posture is incorrect, the user is notified by voice.
     e. Significance: Keep the head, arms, and legs from being recognized when learning, such as constrictive posture, relaxation posture, and incorrect posture.
 
@@ -138,7 +138,7 @@ Yoo Ji-gun (Industrial Management Engineering, 2017061044)
     a. Generate a card in Project To do when a suggestion is made.
     b. The part that you want to create as an issue is convert to issue.
     c. Assign once the person in charge of the work is determined.
-    d. The generated issue is moved to 'Doing' on the project
+    d. The generated issue is moved to 'Doing' on the project.
     e. Developers check out the branch with the name issue/<issue number> from the master. (If the number is 9, issue/9)
     f. When the task is completed, post a pull request to the master branch and request a review from a fellow developer through the reviewer function and select a project. (Pull request will be located in Review Requested)
     g. When the review is applied, perform a Merge. When the work is completed without any problems, close the issue and remove the work branch. (Pull request moved to Reviewed and issue to 'Done'.)
