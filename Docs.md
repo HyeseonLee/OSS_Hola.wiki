@@ -1,9 +1,67 @@
 ## 1. Team Members
-  1. Lee Hyeseon
-  2. Roh Jiyoung
-  3. Yun Jinnan
-  4. Koh Yumi
-  5. Yu Jigun
+Lee Hye-sun (Software Department 2019077183) - Project Manager
+[Back-end]
+- Using A-jax to implement image-by-user, user-by-good functions (OK, OK, Cancel)
+- Implementing the function of sorting and printing images according to category (#tags)
+- Modifying Jocoding's AI training open source
+
+[DataBase]
+- Collect video data by YouTube category (use unique keys by video)
+- Create functional models using relational data base, sqlite3 (Video, Like, Category)
+
+[Front-end]
+- Check and correct the overall layout frame before applying css.
+Noh Ji-young (Industrial Management Engineering Department 2018042660)
+[Back-end]
+- Implementing login/member sign-up function
+- By image, user, and comment function (registration, listing)
+- voice extraction using Kakao's RestAPI (voice technology for posture determination and counting during artificial intelligence training)
+
+[DataBase]
+- Collect video data by YouTube category (use unique keys by video)
+- Create functional models using sqlite3, a relational database (Comment, User, WorkingOutCategory )
+
+[Front-end]
+- Check and correct the overall final layover.
+Yoon Jin-nan (Software Department 2019044802)
+[Back-end]
+- AI motion training
+- Insert video by category
+
+[Database]
+- Collect video data by YouTube category (use unique keys by video)
+
+[Front-end]
+- Signup Page
+- AI detail page frame configuration
+- Modifying the layout of popular video details pages
+- Complement overall layout
+Ko Yu-mi (Industrial Management Engineering Department 2018042533)
+[Back-end]
+- AI motion training
+- Insert video by category
+
+[DataBase]
+- Collect video data by YouTube category (use unique keys by video)
+
+[Front-end]
+- Web Page Base Frame Configuration
+- Home Page Frame Configuration
+- Working out with artificial intelligence home page frame composition
+
+[Documentation]
+Yoo Ji-gun (Industrial Management Engineering, 2017061044)
+[Back-end]
+- AI motion training
+
+[DataBase]
+- Collect video data by YouTube category (use unique keys by video)
+
+[Front-end]
+- Login Page
+- Popular video detail page
+
+[Documentation]
 
 ## 2. Project Home Page
   (# url)
